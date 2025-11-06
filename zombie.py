@@ -65,5 +65,6 @@ class Zombie:
             self.hp -= 1
             if self.hp == 1:
                 self.size = 100
+                self.y = 100
             elif self.hp == 0:
                 game_world.remove_object(self)
